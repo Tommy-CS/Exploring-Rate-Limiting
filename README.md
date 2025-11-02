@@ -1,16 +1,12 @@
 # Exploring-Rate-Limiting
 This project explores rate limiting behavior in web servers using Python by sending bursts of concurrent HTTP requests and measuring how performance changes at different speeds. It was developed for my Computer Networks class using Docker to containerize the environment for testing.
 
----
-
 ## Overview
 The goal of this project was to identify two **rate limit thresholds** of a remote compute server:
 - **First Threshold:** When responses change from floating-point values to rounded integers  
 - **Second Threshold:** When the server starts rejecting requests entirely with an `Error` message  
 
 The Python script (`Template.py`) uses **asyncio** and **aiohttp** to send multiple POST requests per burst, track **requests per second (RPS)**, and classify responses as float, int, or error. It pauses briefly between bursts to avoid overloading the server, detects when the limit is reached, and prints both thresholds automatically.
-
----
 
 ## How It Works
 1. The client first contacts the server’s `/port` endpoint using a **MD5 hash** of the last four digits of the Cougar ID to receive a unique port number.  
@@ -22,8 +18,6 @@ The Python script (`Template.py`) uses **asyncio** and **aiohttp** to send multi
 
 The script records the achieved RPS, classifies responses, and identifies where these transitions occur.
 
----
-
 ## Tools & Libraries
 - **Python 3.11**
 - **aiohttp** – async HTTP client for high-speed requests  
@@ -31,8 +25,6 @@ The script records the achieved RPS, classifies responses, and identifies where 
 - **requests** – retrieves the unique port assignment  
 - **hashlib** – computes MD5 hashes for authentication  
 - **Docker** – used to containerize and test the script in a consistent environment
-
----
 
 ## Example Output
 ```bash
