@@ -29,23 +29,21 @@ The script records the achieved RPS, classifies responses, and identifies where 
 ## Example Output
 ```bash
 $ python3 Template.py <last4_of_ID> 3.14 2.15
-MD5: caa202034f268232c26fac9435f54e15,Port: 4083,First Limit: 179,Second Limit: 268
+MD5: <md5_hash>,Port: <port>,First Limit: 179,Second Limit: 268
 False
 ```
 
 ## Screenshots
 
 ### Without Verbose Mode (-v flag not used)
-<img src="https://github.com/user-attachments/assets/f7d29d60-a0b4-4a2e-823c-964575bf06db" width="600"/> 
+<img src="https://github.com/user-attachments/assets/4e188da4-0cad-49df-8f11-bc7685e6a73a" width="600"/> 
 
 ### With Verbose Mode (-v flag used)
 - This run uses the -v flag, which enables detailed output. It displays every individual server response, the calculated requests per second (RPS) for each burst, and the exact point where the server begins rejecting requests.
 
-<img src="https://github.com/user-attachments/assets/110f8691-8876-46ab-9855-7a0c247eaca5" width="600"/> 
-.
-.
-.
-<img src="https://github.com/user-attachments/assets/d5ee47f6-71a3-4bd0-9496-27f0d6afc6a2" width="600"/> 
+<img src="https://github.com/user-attachments/assets/dc2d2038-1aca-4b4a-be04-12e06c7a7d08" width="600"/> 
+
+<img src="https://github.com/user-attachments/assets/c04b9f51-a7ae-49b0-b00f-826152be2dcc" width="600"/> 
 
 
 
