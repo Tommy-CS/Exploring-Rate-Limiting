@@ -40,7 +40,14 @@ False
 
 ### With Verbose Mode (-v flag used)
 - This run uses the -v flag, which enables detailed output. It displays every individual server response, the calculated requests per second (RPS) for each burst, and the exact point where the server begins rejecting requests.
-<img src="https://github.com/user-attachments/assets/db251f6c-a4b8-48f4-87c2-e90a5e9d4ba2" width="600"/> 
+
+<img src="https://github.com/user-attachments/assets/110f8691-8876-46ab-9855-7a0c247eaca5" width="600"/> 
+.
+.
+.
+<img src="https://github.com/user-attachments/assets/d5ee47f6-71a3-4bd0-9496-27f0d6afc6a2" width="600"/> 
+
+
 
 ## Results
 Testing showed that the server began rejecting requests much faster when overloaded repeatedly or too quickly. This behavior reflects "adaptive rate limiting," where a server dynamically lowers limits in response to recent activity. As a result, several rounds of testing were performed to confirm the points where the responses shifted from floating-point to integer values (first threshold) and from integers to errors (second threshold).
