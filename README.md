@@ -1,5 +1,5 @@
 # Exploring Rate Limiting
-This project explores rate limiting behavior in web servers using Python by sending bursts of concurrent HTTP requests and measuring how performance changes at different speeds. It was developed for my Computer Networks class using Docker to containerize the environment for testing.
+This project explores rate limiting behavior in web servers using Python by sending bursts of concurrent HTTP requests and measuring how performance changes at different speeds. It also uses Docker to containerize the environment for testing.
 
 ## Overview
 The goal of this project was to identify two **rate limit thresholds** of a remote compute server:
